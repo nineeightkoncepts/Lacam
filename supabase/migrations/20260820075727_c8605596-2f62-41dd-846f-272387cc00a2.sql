@@ -1,0 +1,3 @@
+UPDATE public.room_types SET image_url = 'https://images.squarespace-cdn.com/content/v1/64ef60da5f50390332280d92/248a0fe6-943d-47fb-88be-a81f1222d28c/DSC06519.jpg?format=1500w' WHERE name ILIKE '%waterfall%';
+UPDATE public.room_types SET image_url = 'https://images.squarespace-cdn.com/content/v1/64ef60da5f50390332280d92/2e4c1687-424f-43cc-aaee-52933bf77a0b/DSC06444.jpg?format=1500w' WHERE name ILIKE '%family%';
+UPDATE public.room_types SET image_url = 'https://images.squarespace-cdn.com/content/v1/64ef60da5f50390332280d92/6f22c625-84b2-4987-81a2-f8a6892eebf2/DSC06551.jpg?format=1500w' WHERE name ILIKE '%hippo%';
